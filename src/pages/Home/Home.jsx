@@ -1,5 +1,5 @@
 import React from "react";
-import Banner from "./banner";
+import Banner from "./Banner";
 import TopSeller from "./TopSeller";
 import Recomended from "./Recomended";
 import News from "./News";
@@ -8,9 +8,9 @@ const Home = () => {
   return (
     <>
       <Banner />
-      <TopSeller/>
-      <Recomended/>
-      <News/>
+      <TopSeller />
+      <Recomended />
+      <News />
     </>
   );
 };
